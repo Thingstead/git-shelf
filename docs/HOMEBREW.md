@@ -1,11 +1,11 @@
 # Homebrew Distribution
 
-git-shelf is distributed via a [Homebrew tap](https://docs.brew.sh/Taps) at `jwill824/homebrew-tap`.
+git-shelf is distributed via a [Homebrew tap](https://docs.brew.sh/Taps) at `Thingstead/homebrew-tap`.
 
 ## Installing
 
 ```bash
-brew tap jwill824/homebrew-tap
+brew tap thingstead/tap
 brew install git-shelf
 ```
 
@@ -20,7 +20,7 @@ brew upgrade git-shelf
 
 ```bash
 brew uninstall git-shelf
-brew untap jwill824/homebrew-tap
+brew untap thingstead/tap
 ```
 
 ---
@@ -40,7 +40,7 @@ Releases are driven by [Conventional Commits](https://www.conventionalcommits.or
 
 ### 2. Update the formula
 
-The release workflow **automatically** updates `Formula/git-shelf.rb` in `jwill824/homebrew-tap` after each release. No manual steps required.
+The release workflow **automatically** updates `Formula/git-shelf.rb` in `Thingstead/homebrew-tap` after each release. No manual steps required.
 
 For manual updates if needed:
 
@@ -58,7 +58,7 @@ sha256 "<paste-sha256-here>"
 version "X.Y.Z"
 ```
 
-Commit and push to `jwill824/homebrew-tap` — users will get the update on `brew update`.
+Commit and push to `Thingstead/homebrew-tap` — users will get the update on `brew update`.
 
 ### 3. Formula secrets
 
@@ -68,14 +68,14 @@ The release workflow uses the `GH_TOKEN` repository secret (provisioned via `jwi
 
 ## Tap structure
 
-The `jwill824/homebrew-tap` repository can host multiple formulas:
+The `Thingstead/homebrew-tap` repository can host multiple formulas:
 
 ```
-jwill824/homebrew-tap/
+Thingstead/homebrew-tap/
 ├── Formula/
 │   ├── git-shelf.rb
 │   └── other-tool.rb   # add more tools here
 └── README.md
 ```
 
-Users install any formula from the tap after a single `brew tap jwill824/homebrew-tap`.
+Users install any formula from the tap after a single `brew tap thingstead/tap`.

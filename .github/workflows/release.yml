@@ -58,7 +58,7 @@ jobs:
           TARBALL_URL="https://github.com/jwill824/git-shelf/archive/refs/tags/v${VERSION}.tar.gz"
           SHA256=$(curl -sL "$TARBALL_URL" | shasum -a 256 | cut -d' ' -f1)
 
-          git clone https://x-access-token:${HOMEBREW_TAP_TOKEN}@github.com/jwill824/homebrew-tap.git tap-repo
+          git clone https://x-access-token:${HOMEBREW_TAP_TOKEN}@github.com/Thingstead/homebrew-tap.git tap-repo
           cd tap-repo
 
           {
