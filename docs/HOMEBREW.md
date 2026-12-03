@@ -40,29 +40,7 @@ Releases are driven by [Conventional Commits](https://www.conventionalcommits.or
 
 ### 2. Update the formula
 
-The release workflow **automatically** updates `Formula/git-shelf.rb` in `Thingstead/homebrew-tap` after each release. No manual steps required.
-
-For manual updates if needed:
-
-```bash
-VERSION="x.y.z"
-SHA256=$(curl -sL https://github.com/jwill824/git-shelf/archive/refs/tags/v${VERSION}.tar.gz | shasum -a 256 | cut -d' ' -f1)
-echo $SHA256
-```
-
-Then update the formula:
-
-```ruby
-url "https://github.com/jwill824/git-shelf/archive/refs/tags/vX.Y.Z.tar.gz"
-sha256 "<paste-sha256-here>"
-version "X.Y.Z"
-```
-
-Commit and push to `Thingstead/homebrew-tap` — users will get the update on `brew update`.
-
-### 3. Formula secrets
-
-The release workflow uses the `GH_TOKEN` repository secret (provisioned via `jwill824/github-repo-factory`) to push formula updates to the tap automatically.
+The Thingstead tap checks the latest stable GitHub release daily. To publish sooner, run the **Sync git-shelf formula** workflow in [Thingstead/homebrew-tap](https://github.com/Thingstead/homebrew-tap/actions/workflows/sync-git-shelf.yml). The workflow verifies the archive checksum and tests the formula before publishing updates.
 
 ---
 

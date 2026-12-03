@@ -1,4 +1,4 @@
-module github.com/jwill824/git-shelf
+module github.com/Thingstead/git-shelf
 
 go 1.24.0
 

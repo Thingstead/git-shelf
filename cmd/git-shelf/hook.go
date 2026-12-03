@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 
 	"github.com/spf13/cobra"
-	"github.com/jwill824/git-shelf/internal/git"
-	"github.com/jwill824/git-shelf/internal/shelf"
-	"github.com/jwill824/git-shelf/internal/tui"
+	"github.com/Thingstead/git-shelf/internal/git"
+	"github.com/Thingstead/git-shelf/internal/shelf"
+	"github.com/Thingstead/git-shelf/internal/tui"
 )
 
 var hookCmd = &cobra.Command{
