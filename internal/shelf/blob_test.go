@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jwill824/git-shelf/internal/git"
-	"github.com/jwill824/git-shelf/internal/shelf"
+	"github.com/Thingstead/git-shelf/internal/git"
+	"github.com/Thingstead/git-shelf/internal/shelf"
 )
 
 func setupRepo(t *testing.T) *git.Repo {

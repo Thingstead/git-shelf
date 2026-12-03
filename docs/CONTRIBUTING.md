@@ -3,7 +3,7 @@
 ## Getting started
 
 ```bash
-git clone https://github.com/jwill824/git-shelf.git
+git clone https://github.com/Thingstead/git-shelf.git
 cd git-shelf
 go build ./...
 go test ./...

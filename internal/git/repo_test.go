@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/jwill824/git-shelf/internal/git"
+	"github.com/Thingstead/git-shelf/internal/git"
 )
 
 func initTempRepo(t *testing.T) string {

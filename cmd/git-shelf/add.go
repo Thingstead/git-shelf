@@ -5,8 +5,8 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
-	"github.com/jwill824/git-shelf/internal/git"
-	"github.com/jwill824/git-shelf/internal/shelf"
+	"github.com/Thingstead/git-shelf/internal/git"
+	"github.com/Thingstead/git-shelf/internal/shelf"
 )
 
 var addCmd = &cobra.Command{
